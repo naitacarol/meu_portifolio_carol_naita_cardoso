@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Carol Naitá Cardoso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="nome-principal">Carol Naitá Cardoso</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="tema-container">
+            <button id="tema-btn">Tema Escuro</button>
+        </div>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <p class="apresentacao">Olá! Sou iniciante na tecnologia 💻!</p>
+        <p class="descricao">
+            Atualmente sou Analista de Suporte. Gosto de resolver problemas e garantir que tudo funcione conforme os processos. Sou curiosa, motivada a aprender continuamente e enfrentar novos desafios. 🚀
+        </p>
+    </section>
+
+    <section id="formacao">
+        <h2>Formação</h2>
+        <ul>
+            <li>Cursando Tecnologia em Banco de Dados - Faculdade Uninter (2025)</li>
+            <li>Curso de Javascript - Escola Alura (2025)</li>
+            <li>Curso de HTML e CSS - Escola Alura (2025)</li>
+            <li>Curso de Robótica Industrial - Escola Senai/RS (2012)</li>
+            <li>Curso de Reparador de Equipamentos Eletrônicos - Escola Senai/RS (2008)</li>
+        </ul>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Projeto 1</h3>
+                <p>Portfólio</p>
+                <a href="https://github.com/naitacarol/portifolio_carol_naita_cardoso" target="_blank">Ver Projeto</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <form id="formContato">
+            <input type="text" id="nome" name="nome" placeholder="Nome" required>
+            <input type="email" id="email" name="email" placeholder="E-mail" required>
+            <textarea id="mensagem" name="mensagem" placeholder="Mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
